@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- default geradas pelo template, pode manter se quiser -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- nossas cores -->
+    <color name="azul_unifor">#0C5C96</color>
+    <color name="azul_unifor_escuro">#0A4E80</color>
+    <color name="cinza_card">#F2F5F8</color>
+    <color name="cinza_texto">#6E6E6E</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="preto">#000000</color>
+    <color name="marrom_cancelar">#6D2E2E</color>
+    <color name="cinza_botao">#BDBDBD</color>
+    <color name="cinza_escuro">#4F4F4F</color>
+</resources>

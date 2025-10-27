@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BibliotecaApp</string>
+    <string name="empty"></string>
+    <string name="titulo_bemvindo">Bem-vindo ao aplicativo da\nBiblioteca da UNIFOR</string>
+    <string name="login">Login</string>
+    <string name="cadastrar">Cadastre-se</string>
+    <string name="matricula">Matrícula</string>
+    <string name="senha">Senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="esqueceu_senha">Esqueceu a Senha?</string>
+    <string name="nao_tem_cadastro">Não tem cadastro? Cadastre-se</string>
+</resources>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/branco">
+
+    <!-- Top bar centralizado -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/topBar"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Seta voltar (esquerda) -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/empty"
+            app:tint="@color/cinza_texto"
+            android:src="@drawable/baseline_arrow_back_24"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <!-- Logo central -->
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/empty"
+            android:src="@drawable/logo2"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Grupo da direita: sino + menu -->
+        <LinearLayout
+            android:id="@+id/rightGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <!-- Sino -->
+            <ImageView
+                android:id="@+id/btnBell"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/empty"
+                app:tint="@color/cinza_texto"
+                android:src="@drawable/baseline_notifications_24"/>
+
+            <Space
+                android:layout_width="12dp"
+                android:layout_height="0dp"/>
+
+            <!-- Menu (três barrinhas) -->
+            <ImageView
+                android:id="@+id/btnMenu"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/empty"
+                app:tint="@color/cinza_texto"
+                android:src="@drawable/baseline_menu_24"/>
+        </LinearLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <!-- Avatar -->
+    <ImageView
+        android:id="@+id/imgAvatarBg"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/shape_circle_gray"
+        app:layout_constraintTop_toBottomOf="@id/topBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:contentDescription="@string/empty"
+        android:src="@drawable/baseline_person_24"
+        app:tint="@color/cinza_texto"
+        app:layout_constraintTop_toTopOf="@id/imgAvatarBg"
+        app:layout_constraintBottom_toBottomOf="@id/imgAvatarBg"
+        app:layout_constraintStart_toStartOf="@id/imgAvatarBg"
+        app:layout_constraintEnd_toEndOf="@id/imgAvatarBg" />
+
+
+    <!-- Nome e matrícula -->
+    <TextView
+        android:id="@+id/tvNome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="LUCAS LINDO"
+        android:textStyle="bold"
+        android:textColor="@color/preto"
+        app:layout_constraintTop_toBottomOf="@id/imgAvatarBg"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvMatricula"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2412789"
+        android:textColor="@color/cinza_texto"
+        app:layout_constraintTop_toBottomOf="@id/tvNome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Curso -->
+    <TextView
+        android:id="@+id/tvCurso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="ADS"
+        android:textColor="@color/cinza_texto"
+        app:layout_constraintTop_toBottomOf="@id/tvMatricula"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Botão editar perfil -->
+    <TextView
+        android:id="@+id/btnEditarPerfil"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="EDITAR PERFIL"
+        android:textColor="@color/branco"
+        android:background="@drawable/shape_btn_primary"
+        app:layout_constraintTop_toBottomOf="@id/tvCurso"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Salas disponíveis -->
+    <TextView
+        android:id="@+id/tvSalasDisp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="SALAS DISPONÍVEIS PARA O USUÁRIO:\n2/2"
+        android:textColor="@color/cinza_texto"
+        app:layout_constraintTop_toBottomOf="@id/btnEditarPerfil"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <ProgressBar
+        android:id="@+id/progressSalas"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="6dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="6dp"
+        android:max="2"
+        android:progress="2"
+        android:progressTint="@color/azul_unifor"
+        app:layout_constraintTop_toBottomOf="@id/tvSalasDisp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Título últimas reservas -->
+    <TextView
+        android:id="@+id/tvUltimasReservas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="14dp"
+        android:text="ULTIMAS RESERVAS"
+        android:textStyle="bold"
+        android:textColor="@color/cinza_texto"
+        app:layout_constraintTop_toBottomOf="@id/progressSalas"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- Lista simples (mock) das reservas -->
+    <LinearLayout
+        android:id="@+id/listReservas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginHorizontal="8dp"
+        android:background="@color/cinza_card"
+        android:padding="8dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/tvUltimasReservas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Item 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp">
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                app:tint="@color/azul_unifor"
+                android:src="@drawable/baseline_home_24"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="SALA 01   •   HORÁRIO: 15:00 - 18:00"/>
+        </LinearLayout>
+
+        <!-- você pode duplicar mais itens depois -->
+    </LinearLayout>
+
+    <!-- Rodapé com ícones (somente visual, sem ação por enquanto) -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@color/branco"
+        android:gravity="center"
+        android:paddingHorizontal="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Home -->
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/empty"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/cinza_texto"
+            android:src="@drawable/baseline_home_24" />
+
+        <Space android:layout_width="48dp" android:layout_height="0dp"/>
+
+        <!-- Lista -->
+        <ImageView
+            android:id="@+id/navList"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/empty"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/cinza_texto"
+            android:src="@drawable/baseline_format_list_bulleted_24" />
+
+        <Space android:layout_width="48dp" android:layout_height="0dp"/>
+
+        <!-- Calendário -->
+        <ImageView
+            android:id="@+id/navCalendar"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/empty"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/cinza_texto"
+            android:src="@drawable/baseline_calendar_month_24" />
+
+        <Space android:layout_width="48dp" android:layout_height="0dp"/>
+
+        <!-- Pessoa (aba atual) -->
+        <ImageView
+            android:id="@+id/navProfile"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/empty"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/azul_unifor"
+            android:src="@drawable/baseline_person_24" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
